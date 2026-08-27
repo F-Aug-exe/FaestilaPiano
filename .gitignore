@@ -1,0 +1,35 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Build]/
+/[Builds]/
+/[Logs]/
+/[UserSettings]/
+/[MemoryCaptures]/
+/[Recording]/
+
+# Archivos de configuración de Gradle / Android generados por Unity
+.gradle/
+**/local.properties
+
+# Archivos temporales del sistema y del editor
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.savedData
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Carpetas de compilación y debug de Android (vistas en tu captura)
+*BurstDebugInformation*
+*BackUpThisFolder*
+/*.apk
+.utmp/
+.vscode/

@@ -1,0 +1,623 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.6f1 (0e0577a1a2ac) revision 918903'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario" at "2026-08-27T09:55:22.7948036Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'es' Physical Memory: 38805 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-08-27T09:55:22Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Unity.exe
+-projectpath
+D:\unity\JaleaJam
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-Usuario
+-hubSessionId
+a51922c6-a618-42e8-b206-feb0e7e1d78e
+-accessToken
+a576TysftlJCvgIESg5Y6qc6cHd4GVMWFgQA6W74bA4004f
+Successfully changed project path to: D:\unity\JaleaJam
+D:/unity/JaleaJam
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [25504]  Target information:
+
+Player connection [25504]  * "[IP] 26.216.194.196 [Port] 55504 [Flags] 2 [Guid] 4129184601 [EditorId] 4129184601 [Version] 1048832 [Id] WindowsEditor(7,Fa-lA-doC-Emi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25504]  * "[IP] 192.168.1.8 [Port] 55504 [Flags] 2 [Guid] 4129184601 [EditorId] 4129184601 [Version] 1048832 [Id] WindowsEditor(7,Fa-lA-doC-Emi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25504] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25504] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Usuario"
+[Licensing::IpcConnector] LicenseClient-Usuario channel disconnected successfully.
+[Licensing::IpcConnector] Channel LicenseClient-Usuario-6000.5.6 doesn't exist
+[Package Manager] Connected to IPC stream "Upm-21408" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Module] Successfully launched the LicensingClient (PId: 25308)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Usuario-6000.5.6, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario-6000.5.6" at "2026-08-27T09:55:28.4825105Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25308, path: "C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              5f8fb9f2051d46ab8cbefae018d2b097
+  Correlation Id:          1c1f0f14cd680f3bc94c3a4529c65ee6
+  External correlation Id: 3792978290089045959
+  Machine Id:              sIn55B0g26E3f1W9Xnv7Yb7xKiY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Usuario-6000.5.6" (connect: 4.37s, validation: 0.74s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario-6000.5.6-notifications" at "2026-08-27T09:55:29.2449539Z"
+[Licensing::Module] Connected to LicensingClient (PId: 25308, launch time: 0.04, total connection time: 5.13s)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token a576Tysftl...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673298835822-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 6.49s
+[Licensing::Module] Licensing is initialized (took 5.19s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 911 unused hashed content files
+Refreshing native plugins compatible for Editor in 8.12 ms, found 0 plugins.
+Initialize engine version: 6000.5.6f1 (0e0577a1a2ac)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/unity/JaleaJam/Assets
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon(TM) Graphics
+[D3D12 Device Filter] Driver Version: 31.0.21923.1000
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 22421 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Vendor": "ATI", "Device Type:": Integrated}
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1638)
+    Vendor:   ATI
+    VRAM:     22421 MB
+    Driver:   31.0.21923.1000
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56408
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.327723 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.581 seconds
+Domain Reload Profiling: 3418ms
+	BeginReloadAssembly (376ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (242ms)
+	initialDomainReloadingComplete (552ms)
+	LoadAllAssembliesAndSetupDomain (1656ms)
+		LoadAssemblies (365ms)
+		AnalyzeDomain (1551ms)
+			TypeCache.Refresh (1549ms)
+				TypeCache.ScanAssembly (1260ms)
+	FinalizeReload (584ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (166ms)
+			ProcessInitializeOnLoadMethodAttributes (244ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 65 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@15.1.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.animation@6d5a363ae647)
+    com.unity.2d.aseprite@5.0.3 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.aseprite@d13865913efa)
+    com.unity.2d.psdimporter@14.0.3 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.psdimporter@5d82044f9e43)
+    com.unity.2d.spriteshape@15.0.3 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.spriteshape@fcb7ec61a58b)
+    com.unity.2d.tilemap.extras@8.0.3 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.tilemap.extras@a80140457adc)
+    com.unity.2d.tooling@3.0.1 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.tooling@6f06ffb033c0)
+    com.unity.collab-proxy@2.13.3 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.collab-proxy@4f3be89e8675)
+    com.unity.ide.rider@3.0.39 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.27 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.ide.visualstudio@dc1ddd4f09b6)
+    com.unity.inputsystem@1.20.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.timeline@1.8.12 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.timeline@8cd8509afae5)
+    com.unity.visualscripting@1.9.11 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.visualscripting@8bed5ad90189)
+    com.unity.2d.common@14.0.1 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.common@73badf92ba8b)
+    com.unity.searcher@4.9.4 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.unity.burst@1.8.29 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.burst@6bb9aca3ef38)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.sprite@053a968eab56)
+    com.unity.2d.tilemap@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.2d.tilemap@b959501fd678)
+    com.unity.multiplayer.center@1.0.1 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.multiplayer.center@b860850997d0)
+    com.unity.render-pipelines.universal@17.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.render-pipelines.universal@73b4c4ff130e)
+    com.unity.test-framework@1.7.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.test-framework@1405238725ab)
+    com.unity.ugui@2.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.ugui@67707a67a4ab)
+    com.unity.modules.accessibility@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.ext.nunit@44f7d31723bd)
+    com.unity.render-pipelines.core@17.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.render-pipelines.core@645717f21c5f)
+    com.unity.shadergraph@17.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.shadergraph@8d7376ec43ee)
+    com.unity.render-pipelines.universal-config@17.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.render-pipelines.universal-config@fdda01c80fe3)
+    com.unity.collections@6.5.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.collections@a43cabe808ca)
+    com.unity.mathematics@1.4.0 (location: D:\unity\JaleaJam\Library\PackageCache\com.unity.mathematics@981956d94fb6)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\unity\JaleaJam
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 46.2155ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/unity/JaleaJam
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@6bb9aca3ef38\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 976.8856ms
+ExitCode: 0 Duration: 4s515ms
+[ 843/1090  1s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (4.43 seconds), 1 items updated, 1090 evaluated
+AssetDatabase: script compilation time: 5.564496s
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 312.28 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.35 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  9.639 seconds
+Domain Reload Profiling: 14223ms
+	BeginReloadAssembly (380ms)
+		DisableScriptedObjects (34ms)
+		CreateAndSetChildDomain (167ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (70ms)
+	LoadAllAssembliesAndSetupDomain (4106ms)
+		LoadAssemblies (3824ms)
+		AnalyzeDomain (271ms)
+			TypeCache.Refresh (191ms)
+				TypeCache.ScanAssembly (177ms)
+			BuildScriptInfoCaches (70ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (9641ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (105ms)
+			ProcessInitializeOnLoadAttributes (4535ms)
+			ProcessInitializeOnLoadMethodAttributes (3597ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Starting new worker id: 0 with log in D:/unity/JaleaJam/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=dddb57f6f97b4f449b5adca8e32992c4): Total: 52.366 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=41802 ms
+		Asset DB Callback time: managed=176 ms, native=92 ms
+		Scripting: domain reloads=1, domain reload time=4657 ms, compile time=5566 ms, other=70 ms
+		Project Asset Count: scripts=1594, non-scripts=3130
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 94.107ms
+	ApplyChangesToAssetFolders: 0.738ms
+	Scan: 15746.428ms
+	Collect global state as custom dependencies: 23.708ms
+	CategorizeScriptCompilationAssets: 3835.160ms
+	ProcessAssetsWithTransientArtifactChanges: 113.925ms
+	CategorizeAssets: 64.114ms
+	CompileScripts: 5566.344ms
+	ImportOutOfDateAssets: 10088.099ms (10015.310ms without children)
+		UnloadImportedAssets: 1.053ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.015ms
+		ImportSchedulerStart: 70.674ms
+	PostProcessAllAssets: 177.047ms
+		MonoPostProcessAllAssets: 176.931ms
+			SyncVS.PostprocessSyncProject 141.019ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.278ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.080ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.750ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.076ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.764ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.528ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.456ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.340ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.304ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.258ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.232ms
+	UnloadStreamsBegin: 2.862ms
+	PersistCurrentRevisions: 0.155ms
+	GenerateScriptTypeHashes: 2.260ms
+	GenerateScriptTypeSerializationHashes: 3.823ms
+	Untracked: 16648.149ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Worker ready: AssetImportWorkerHW0 0
+Scanning for USB devices : 18.707ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-JaleaJam
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            30.513 ms
+	Integration:            258.074 ms
+	Integration of assets:  0.025 ms
+	Thread Wait Time:       -0.002 ms
+	Total Operation Time:   288.609 ms
+Unloading 7367 unused Assets / (8.1 MB). Loaded Objects now: 8275.
+Memory consumption went from 435.7 MB to 427.6 MB.
+Total: 17.265100 ms (FindLiveObjects: 0.922800 ms CreateObjectMapping: 2.813800 ms MarkObjects: 8.207900 ms  DeleteObjects: 5.316900 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout D:\unity\JaleaJam\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Usuario/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+D3D11 device created for Microsoft Media Foundation video decoding.
+[Project] Loading completed in 85.938 seconds
+	Project init time: 				82.846 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		5.444 seconds
+		Asset Database init time: 		2.657 seconds
+		Global illumination init time: 	0.007 seconds
+		Assemblies load time: 			12.738 seconds
+		Unity extensions init time: 	0.045 seconds
+		Asset Database refresh time: 	52.366 seconds
+	Scene opening time: 			2.878 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1787824608706,"processId":21408,"projectLoad":85.9380719,"projectInit":82.8458743,"templateInit":0.0,"packageManagerInit":5.4438971,"assetDatabaseInit":2.6566114,"globalIlluminationInit":0.0069924,"assembliesLoad":12.7383522,"unityExtensionsInit":0.0448809,"assetDatabaseRefresh":52.3662694,"sceneOpening":2.8783076}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1787824608707,"processId":21408,"editorVersion":"6000.5.6f1 (0e0577a1a2ac)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=ade5380573b8d5b4988de120eab6fdeb): Total: 0.104 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Created GICache directory at C:/Users/Usuario/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.040s, timestamps: [88.084 - 88.124]
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "a576Tysf"... (expires: 2026-08-27T11:52:53Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received 'c0704df8-4bb2-4035-8350-ae211d928b14'.
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 125mb
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=7a585c8642571114087f9cfe14cb7259): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d4615435d3789934f91182edffb4f9c9): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=718082457b942844885bf0e2d211ae92): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=96bcd69dad3d74e42bd7f431efeda6bc): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Starting new worker id: 1 with log in D:/unity/JaleaJam/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 109e9bdd0fcc649c5bc59085c35bdc83 - Path: Assets/Scenes - Importer: PreviewImporter -> (ImportResultId: '2b537e596677218d0484668e3f6c7dd3') in 0.0197284 seconds
+Worker ready: AssetImportWorkerHW1 1
+Asset Pipeline Refresh (id=77a84fb233a6c4b43a310d8d43f3060f): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=6141f51793355bf4d8dbdf61eb96b432): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker0] Imported GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter -> (ImportResultId: '3aa02e5fcf64c7505b6d074e63811f0f') in 0.0209391 seconds
+Importing 'GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios' with importer (DefaultImporter)
+Imported 'GUID: d920bb34b59155a468b2845f81757c5a' -> (Import Result ID: '49f63b63ffa5c9f9bdb12885b9ea1d1d') in 0.022 seconds [static dependencies only]. Details - ImportResultOutputID=0661e0a16bce3bc0ece7fd4f70ff0145 DependenciesID=bbb6da65b1e329ef4e60941e12ff4f0f StaticDependenciesID=7eb73a1f40cb98023593570c03f55ab5 
+Refreshing native plugins compatible for Editor in 2.16 ms, found 5 plugins.
+Asset Pipeline Refresh (id=33e82ab777eb81f479490702a86275bf): Total: 0.204 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Request Asset Garbage Collect because used heap size increased from 428.2 MB to 0.68 GB, exceeding the threshold of 256.0 MB.
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+[Worker0] Imported GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios - Importer: PreviewImporter -> (ImportResultId: '34ea54bfa9275496b0927f2ba4b0d5bf') in 0.0110086 seconds
+Unloading 93 unused Assets / (17.2 MB). Loaded Objects now: 9378.
+Memory consumption went from 0.67 GB to 0.66 GB.
+Total: 23.405600 ms (FindLiveObjects: 0.555300 ms CreateObjectMapping: 1.412700 ms MarkObjects: 15.887500 ms  DeleteObjects: 5.548300 ms)
+
+[Worker0] Imported GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6a2ccaae1f80144662d05f0faa6e04f3') in 0.0606891 seconds
+[Worker0] Imported GUID: 2bcd2660ca9b64942af0de543d8d7100 - Path: Assets/InputSystem_Actions.inputactions - Importer: PreviewImporter -> (ImportResultId: 'c17ff38faaad805c8cf59ef0c484892f') in 0.0256383 seconds
+[Worker0] Imported GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/DefaultVolumeProfile.asset - Importer: PreviewImporter -> (ImportResultId: 'd10a965bd32fa367dc63a51617986fb7') in 0.0104166 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Package [com.unity.android.render-service] cannot be found
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=8ef8f3d02a44a824395f03d6dfc12639): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Package [com.unity.android.render-service] cannot be found
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=fcdbc1ca6fe4af14596512581b84a9af): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=8ca68ffe8d8b73844881a117712460fe): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/FA#.wav' with importer (AudioImporter)
+Imported 'GUID: d0579ea277ce34df1b7cb0210aeba22b' -> (Import Result ID: 'b71d668262d26c69545452ec3df75dab') in 0.208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eba7c275bc02f5bee1e122d291f21a7d DependenciesID=17297b3a719e5e03f8fa567db2d21c8d StaticDependenciesID=3a9d368f6adfa3801b1fe1e6ebf036a5 
+Importing 'GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/LA#.wav' with importer (AudioImporter)
+Imported 'GUID: d029fe943a6544cf2a9d33932f5f938f' -> (Import Result ID: '3b53e5921836466276d5f601a8d29f65') in 0.067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c5c350d5d63cf9d85de7dc88f28cf94 DependenciesID=5fb51948b87bfa8e09acb55a960ea360 StaticDependenciesID=ed701597cd159193d42d2af190ef1074 
+Importing 'GUID: 22356d7119c884c6999893be5270f730 - Path: Assets/RE#.wav' with importer (AudioImporter)
+Imported 'GUID: 22356d7119c884c6999893be5270f730' -> (Import Result ID: '66eb6fbddaf9dfaebc12f7b0497ac857') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d67779f053d669465c3156690ec740a DependenciesID=2f101ba91bf3c1702d536abd61737631 StaticDependenciesID=54b48e7380d1415c6152b91ffdbd0dc6 
+Importing 'GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/SI.wav' with importer (AudioImporter)
+Imported 'GUID: 43cf9722e020b4f60931a102600a0bd7' -> (Import Result ID: '0737099c3a5be7dc5a6544e6c0029867') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=518b4b369a8093d07420b90aa79ed5f4 DependenciesID=7916832e1458cd909e872f4ec3685025 StaticDependenciesID=0e8d626e6b513011b5fc3eb19a1d267c 
+Importing 'GUID: 043ea2ba266634c1ba928f0ac1757f8c - Path: Assets/RE.wav' with importer (AudioImporter)
+Imported 'GUID: 043ea2ba266634c1ba928f0ac1757f8c' -> (Import Result ID: 'bedf7021fa605846a3becae5c97142ad') in 0.174 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7ab8111c1100d376639b28f46081ed8 DependenciesID=927dec1bc4267a278e38298b13dbde10 StaticDependenciesID=3c9e57425ad06505834a3ecaa87652b0 
+Importing 'GUID: 24847b4743bf84cc38aaa12f818abd9d - Path: Assets/SOL.wav' with importer (AudioImporter)
+Imported 'GUID: 24847b4743bf84cc38aaa12f818abd9d' -> (Import Result ID: 'ddbb25bb357c6d3444d6004dd81de29a') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ba7e988b08c93e093f255a00d9113540 DependenciesID=8cda3674c4dd0fe2de71323359567516 StaticDependenciesID=b4137bf5fe40fd1fe36639d804a99327 
+Importing 'GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/DO#.wav' with importer (AudioImporter)
+Imported 'GUID: 242cefeb040ed477da605eed352e6d2b' -> (Import Result ID: '4bf6536d06891f0885598d1e7e30e2d4') in 0.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d89c6f81490cf78c12a1539646b30582 DependenciesID=833110af43dd52f31695b0cd66bfd0b2 StaticDependenciesID=f230a32426f124b1de1feeb9d8584038 
+Importing 'GUID: a49a60b30d7d14aa1b4987cc4f4d57ac - Path: Assets/MI.wav' with importer (AudioImporter)
+Imported 'GUID: a49a60b30d7d14aa1b4987cc4f4d57ac' -> (Import Result ID: '157f094f206f167cf354afd474deed58') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=addd4b1ecd2ffd4778c1b58a36de6d13 DependenciesID=447713c9d1f0cb332aa56c3d54797d9a StaticDependenciesID=9d2f6f2589521e4c43795872f71a5dfc 
+Importing 'GUID: e5f59cbf8d0224d49b51f2f3c598888f - Path: Assets/LA.wav' with importer (AudioImporter)
+Imported 'GUID: e5f59cbf8d0224d49b51f2f3c598888f' -> (Import Result ID: '75fc8a77cc7c2add085590b5ec2ddcc1') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e77d01ce935277cf6261e64fee8b776 DependenciesID=b77a7bac25396929276d31baedbc7afa StaticDependenciesID=9b6e1841756059dbf8c2a3e0baee005d 
+Importing 'GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/FA.wav' with importer (AudioImporter)
+Imported 'GUID: 273ec1e520e474736a540b33e48be270' -> (Import Result ID: '643a4d61f83c20e2a9a5511be0713803') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=696b4129b951c921fff69c7d6612e65d DependenciesID=6eb0e08e3845364b1334d1e7caaecc36 StaticDependenciesID=90efedf2c7ec58f9f847fd5d31e4e138 
+Importing 'GUID: 67db6447946b54c2584cf17a773625e4 - Path: Assets/DO.wav' with importer (AudioImporter)
+Imported 'GUID: 67db6447946b54c2584cf17a773625e4' -> (Import Result ID: 'a66c57a2c2502d49432d43c11f05e4c8') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d63966dc5d5fd86343a313faf9daafb DependenciesID=893c6dabc484f401513c9344d525b65a StaticDependenciesID=e2096f458213116de28db39680cde7b6 
+Importing 'GUID: bbd21168df0c14cd8916d11a0e164431 - Path: Assets/DO2.wav' with importer (AudioImporter)
+Imported 'GUID: bbd21168df0c14cd8916d11a0e164431' -> (Import Result ID: 'bf3503a3d661e1e62e1da0bc11039371') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a7803b0eb333ae9e18b7aaadf827d75c DependenciesID=4024b86ebb8be4710b4518743355b7d7 StaticDependenciesID=409ae952e02c39e1599a82fba47bfc50 
+Importing 'GUID: ac51a6fd3c2894d6c9f327b81e2daf52 - Path: Assets/SOL#.wav' with importer (AudioImporter)
+Imported 'GUID: ac51a6fd3c2894d6c9f327b81e2daf52' -> (Import Result ID: 'a665489ca8ed95f8643f4ac720b95252') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=688ffa868c84310ce90c4992a421cd70 DependenciesID=453b6b50c561ef6bafb4966cebfd86a7 StaticDependenciesID=522e0ff2eb92e52e3decc696effb0e47 
+Refreshing native plugins compatible for Editor in 2.38 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=7df72e33ff7208a4e87a16219c0dcb54): Total: 1.323 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=13 (actual=13, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=1301 ms
+		Asset DB Callback time: managed=10 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1595, non-scripts=3143
+		Asset File Changes: new=13, changed=13, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.150ms
+	Scan: 33.725ms
+	Collect global state as custom dependencies: 0.288ms
+	OnSourceAssetsModified: 0.174ms
+	ProcessAssetsWithTransientArtifactChanges: 0.089ms
+	CategorizeAssets: 16.751ms
+	ImportOutOfDateAssets: 1230.789ms (9.075ms without children)
+		ImportManagerImport: 1186.160ms (0.902ms without children)
+			UpdateCategorizedAssets: 0.123ms
+		UnloadImportedAssets: 0.252ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.635ms
+		ImportSchedulerStart: 34.622ms
+	PostProcessAllAssets: 9.576ms
+		XRBuildSystem.XRAssetImported 3.832ms
+		VersionControlSettings.HiddenFilePostprocess 0.106ms
+		MonoPostProcessAllAssets: 5.158ms
+			AssetPostprocessor.OnPostprocessAllAssets 2.375ms
+			SyncVS.PostprocessSyncProject 0.789ms
+			AssetChangedListener.OnPostprocessAllAssets 0.788ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.245ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.216ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.064ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 8.181ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.198ms
+	PersistCurrentRevisions: 0.391ms
+	Untracked: 22.426ms
+
+Asset Pipeline Refresh (id=5324950fd2c643f4e992ecd3f213bb9a): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker0] Imported GUID: a49a60b30d7d14aa1b4987cc4f4d57ac - Path: Assets/MI.wav - Importer: PreviewImporter -> (ImportResultId: 'd08b5ddadcc8e6e75289619bd3422aad') in 0.0909613 seconds
+Starting new worker id: 2 with log in D:/unity/JaleaJam/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 22356d7119c884c6999893be5270f730 - Path: Assets/RE#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5df7939c11a1f597013aa60616f8781d') in 0.0549536 seconds
+Starting new worker id: 3 with log in D:/unity/JaleaJam/Logs/AssetImportWorkerHW3.log
+[Worker0] Imported GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/SI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b2474eeee34344931934638d20e58c2e') in 0.0348041 seconds
+[Worker0] Imported GUID: 24847b4743bf84cc38aaa12f818abd9d - Path: Assets/SOL.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '40012b1d3281a69e5cebe2d6e91c55a4') in 0.0282002 seconds
+[Worker1] Imported GUID: e5f59cbf8d0224d49b51f2f3c598888f - Path: Assets/LA.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ec2006bb4779bd8e1fe2eb61763bfd7e') in 0.1390143 seconds
+[Worker0] Imported GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/DO#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '70dd9a0a64132c6d5eab2178c5b31abe') in 0.0321748 seconds
+[Worker1] Imported GUID: 67db6447946b54c2584cf17a773625e4 - Path: Assets/DO.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '41dbff979dedd2bc67aa3752cc795505') in 0.0285104 seconds
+[Worker1] Imported GUID: a49a60b30d7d14aa1b4987cc4f4d57ac - Path: Assets/MI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '49f88f265b9bd36e458fd11953080236') in 0.0264304 seconds
+[Worker0] Imported GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/LA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '493c49fc5c93b847d0f37d80ac832f21') in 0.0272893 seconds
+[Worker0] Imported GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/FA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8489a669cf41a74b7866aba1479ed452') in 0.0253254 seconds
+[Worker1] Imported GUID: ac51a6fd3c2894d6c9f327b81e2daf52 - Path: Assets/SOL#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1468617ee59d582b01be40c0e805afdd') in 0.0287708 seconds
+[Worker0] Imported GUID: bbd21168df0c14cd8916d11a0e164431 - Path: Assets/DO2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d94021fda689a3fdb4e1c294dec44b8') in 0.0327383 seconds
+[Worker1] Imported GUID: 043ea2ba266634c1ba928f0ac1757f8c - Path: Assets/RE.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1097d6ad964ee6a5fd069f5f9581f5aa') in 0.0338003 seconds
+[Worker0] Imported GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/FA.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bcc116ae325e20ab26299f7c1860b899') in 0.0268943 seconds
+Worker ready: AssetImportWorkerHW2 2
+Worker ready: AssetImportWorkerHW3 3
+[Worker2] Imported GUID: ac51a6fd3c2894d6c9f327b81e2daf52 - Path: Assets/SOL#.wav - Importer: PreviewImporter -> (ImportResultId: '3740d70958af354e3f675e5706f1c092') in 0.1090964 seconds
+[Worker2] Imported GUID: e5f59cbf8d0224d49b51f2f3c598888f - Path: Assets/LA.wav - Importer: PreviewImporter -> (ImportResultId: '3572ce96d9d76bed18e5b058b7219a55') in 0.0299357 seconds
+Refreshing native plugins compatible for Editor in 2.16 ms, found 5 plugins.
+Asset Pipeline Refresh (id=4bb7fa9c1b6d0ae4aaf5aafb588cd432): Total: 0.094 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=5852fb1fa2d9e314eb0fb748f21efadb): Total: 0.001 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/Audios/SI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a0e006bf26fdb037774de18238f426e7') in 0.0223198 seconds
+[Worker1] Imported GUID: 24847b4743bf84cc38aaa12f818abd9d - Path: Assets/Audios/SOL.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9371f9ab93bec8bbd440b46dfb6a7400') in 0.0228271 seconds
+[Worker0] Imported GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/Audios/DO#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '71abe5d89b380573cfed75d4be5c7e88') in 0.0255584 seconds
+[Worker1] Imported GUID: 67db6447946b54c2584cf17a773625e4 - Path: Assets/Audios/DO.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f45ad674cf7e337c9386ced3faa3201d') in 0.0250771 seconds
+[Worker1] Imported GUID: a49a60b30d7d14aa1b4987cc4f4d57ac - Path: Assets/Audios/MI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bf4e62c7d0a43ed6ff51b9513e481cc6') in 0.0239244 seconds
+[Worker0] Imported GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/Audios/LA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'de2a58a6e36c07965cc364cb4eecd82d') in 0.026265 seconds
+[Worker1] Imported GUID: ac51a6fd3c2894d6c9f327b81e2daf52 - Path: Assets/Audios/SOL#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7170eba0fb6b5d411c9213d64b406b3c') in 0.0282959 seconds
+[Worker0] Imported GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/Audios/FA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5e81326c52d9610a9a3c821dca480642') in 0.0284645 seconds
+[Worker1] Imported GUID: bbd21168df0c14cd8916d11a0e164431 - Path: Assets/Audios/DO2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '75a94981adbcb7b23abace8e8a47d52c') in 0.026958 seconds
+[Worker0] Imported GUID: 043ea2ba266634c1ba928f0ac1757f8c - Path: Assets/Audios/RE.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6f1f74817897324e0f53833a6cbd21c7') in 0.0244872 seconds
+[Worker2] Imported GUID: 22356d7119c884c6999893be5270f730 - Path: Assets/Audios/RE#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4e0ee271bfe92998d00cc2fdd6ff644c') in 0.1501548 seconds
+[Worker3] Imported GUID: e5f59cbf8d0224d49b51f2f3c598888f - Path: Assets/Audios/LA.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7e91d3403d10182f4fe5403ba3b1095c') in 0.1601602 seconds
+[Worker1] Imported GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/Audios/FA.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '826350bd071b064abe8ebf7ad4367620') in 0.0297663 seconds
+Asset Pipeline Refresh (id=755f3e0fe78a2c2418bf19e1dbc1df77): Total: 0.013 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=62048db29fedd694db8d1a911a5ac07a): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=73c2a84dfb712db40b7b74b5d6304f0b): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d02100dc74f60d346a7090d0e1db7123): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=a3956723d58f6994bb9e3fec93418cc9): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Package [com.unity.android.render-service] cannot be found
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=65c0fbdc32270b5488a929063a3e5597): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/DefaultVolumeProfile.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 3f9215ea0144899419cfbc0957140d3f' -> (Import Result ID: '530be8007424cd3ebda07cbafc470ac1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=547dda1624de4b0e660d870610c2b8c3 DependenciesID=9ee2fc3101a8eef98221a26a767ed171 StaticDependenciesID=32df357db9a93724c7dc97de811ddb16 
+Refreshing native plugins compatible for Editor in 2.58 ms, found 5 plugins.
+Asset Pipeline Refresh (id=478a38bc23a36c84790486f20a194e01): Total: 0.075 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: '842f942897a434fd2dc2bb9202b11ef1') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=d9e1b38d15056e7131fe2ca7dd7db718 DependenciesID=ba1455417242e08dbc749a6d43ed4707 StaticDependenciesID=d0abbca9a3e347bf4ee0966fcabb48ff 
+Refreshing native plugins compatible for Editor in 2.14 ms, found 5 plugins.
+Asset Pipeline Refresh (id=efa218c48d03c8d4999d0837c64247cf): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 31609; Successful remaps: 2
+Serialized file version minimum: 22, current 23
+[LAYOUT] About to save layout D:\unity\JaleaJam\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Usuario/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-Usuario-6000.5.6-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Usuario-6000.5.6 channel disconnected successfully.
+Shut down.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 6272
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1787827961724,"processId":21408,"allocatedMemory":52328191,"memoryLabels":[{"Default":225120},{"Permanent":15516},{"NewDelete":109773},{"Thread":4197560},{"Manager":821253},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":855031},{"Material":24},{"GfxDevice":55328},{"Animation":952},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":80592},{"Input":45280},{"JobScheduler":256},{"TextLib":50929},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1596700},{"BaseObject":1670601},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":24800},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":9782},{"StaticString":3808},{"Utility":2673946},{"PoolAlloc":2360},{"AI":80},{"TypeTree":17165},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7208},{"WebRequest":4764},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33097752},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":552},{"Hierarchy":1176},{"UIElements":958480},{"CoreStats":13688},{"Identifiers":6768},{"Gui":531},{"EditorUtility":275734},{"VersionControl":8},{"Undo":931},{"AssetDatabase":5052156},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35345},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":213},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3484},{"Windowing":456},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
