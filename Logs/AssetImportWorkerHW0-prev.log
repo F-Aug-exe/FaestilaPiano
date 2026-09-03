@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.5/staging' branch; Version is '6000.5.6f1 (0e0577a1a2ac) revision 918903'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario" at "2026-08-27T16:53:57.6095024Z"
 OS: 'Windows 11  (10.0.26200) Core' Language: 'es' Physical Memory: 38805 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario" at "2026-08-27T09:56:40.582764Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-08-27T09:56:40Z
+Date: 2026-08-27T16:53:57Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.6f1\Editor\Unity.exe
@@ -19,9 +19,9 @@ D:/unity/JaleaJam
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-64140
+57474
 -parentPid
-21408
+1796
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -84,14 +84,14 @@ D:/unity/JaleaJam
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [15752]  Target information:
+Player connection [19632]  Target information:
 
-Player connection [15752]  * "[IP] 26.216.194.196 [Port] 0 [Flags] 2 [Guid] 1938958673 [EditorId] 1938958673 [Version] 1048832 [Id] WindowsEditor(7,Fa-lA-doC-Emi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19632]  * "[IP] 26.216.194.196 [Port] 0 [Flags] 2 [Guid] 2924511738 [EditorId] 2924511738 [Version] 1048832 [Id] WindowsEditor(7,Fa-lA-doC-Emi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [15752]  * "[IP] 192.168.1.8 [Port] 0 [Flags] 2 [Guid] 1938958673 [EditorId] 1938958673 [Version] 1048832 [Id] WindowsEditor(7,Fa-lA-doC-Emi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19632]  * "[IP] 192.168.1.8 [Port] 0 [Flags] 2 [Guid] 2924511738 [EditorId] 2924511738 [Version] 1048832 [Id] WindowsEditor(7,Fa-lA-doC-Emi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [15752] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [15752] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [19632] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19632] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -103,7 +103,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 4.37 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 4.74 ms, found 5 plugins.
 Initialize engine version: 6000.5.6f1 (0e0577a1a2ac)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path D:/unity/JaleaJam/Assets
@@ -123,30 +123,40 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56856
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56036
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004876 seconds.
+[Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.1'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Usuario"
 [Licensing::IpcConnector] LicenseClient-Usuario channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario-6000.5.6" at "2026-08-27T09:56:41.7972053Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25308, path: "C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario-6000.5.6" at "2026-08-27T16:53:58.9019766Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13436, path: "C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              d49bb18b2158444f9e3fabd387e094e4
-  Correlation Id:          1c1f0f14cd680f3bc94c3a4529c65ee6
-  External correlation Id: 3601240178674445116
+  Session Id:              f0599af7378a45ce9d7aad57db1253e1
+  Correlation Id:          5bc42459aa7827a4cbdf73f7f576c778
+  External correlation Id: 712225215992623191
   Machine Id:              sIn55B0g26E3f1W9Xnv7Yb7xKiY=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Usuario-6000.5.6" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario-6000.5.6-notifications" at "2026-08-27T09:56:41.8047928Z"
-[Licensing::Module] Licensing Background thread has ended after 1.22s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Usuario-6000.5.6" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Usuario-6000.5.6-notifications" at "2026-08-27T16:53:58.9215911Z"
+[Licensing::Module] Licensing Background thread has ended after 1.31s
+[Licensing::Module] Licensing is initialized (took 0.45s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673298835822-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.6f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.453291 seconds.
+Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -155,267 +165,851 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.451 seconds
-Domain Reload Profiling: 1137ms
-	BeginReloadAssembly (178ms)
+- Finished resetting the current domain, in  0.657 seconds
+Domain Reload Profiling: 1830ms
+	BeginReloadAssembly (150ms)
 	RebuildCommonClasses (7ms)
 	RebuildNativeTypeToScriptingClass (27ms)
-	initialDomainReloadingComplete (110ms)
-	LoadAllAssembliesAndSetupDomain (362ms)
-		LoadAssemblies (174ms)
-		AnalyzeDomain (271ms)
-			TypeCache.Refresh (269ms)
-				TypeCache.ScanAssembly (247ms)
-	FinalizeReload (453ms)
+	initialDomainReloadingComplete (554ms)
+	LoadAllAssembliesAndSetupDomain (434ms)
+		LoadAssemblies (146ms)
+		AnalyzeDomain (307ms)
+			TypeCache.Refresh (305ms)
+				TypeCache.ScanAssembly (286ms)
+	FinalizeReload (659ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (103ms)
-			ProcessInitializeOnLoadAttributes (114ms)
-			ProcessInitializeOnLoadMethodAttributes (136ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (162ms)
+			ProcessInitializeOnLoadAttributes (179ms)
+			ProcessInitializeOnLoadMethodAttributes (179ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: 4673298835822-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
+Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 2.96 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.33 ms, found 5 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.059 seconds
-Domain Reload Profiling: 2193ms
-	BeginReloadAssembly (218ms)
-		DisableScriptedObjects (9ms)
-		CreateAndSetChildDomain (41ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (74ms)
-	LoadAllAssembliesAndSetupDomain (816ms)
-		LoadAssemblies (477ms)
-		AnalyzeDomain (306ms)
-			TypeCache.Refresh (229ms)
-				TypeCache.ScanAssembly (208ms)
-			BuildScriptInfoCaches (68ms)
-			ResolveRequiredComponents (6ms)
-	FinalizeReload (1060ms)
+- Finished resetting the current domain, in  1.178 seconds
+Domain Reload Profiling: 2362ms
+	BeginReloadAssembly (295ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (53ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (774ms)
+		LoadAssemblies (432ms)
+		AnalyzeDomain (319ms)
+			TypeCache.Refresh (237ms)
+				TypeCache.ScanAssembly (213ms)
+			BuildScriptInfoCaches (71ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1179ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (110ms)
-			ProcessInitializeOnLoadAttributes (434ms)
-			ProcessInitializeOnLoadMethodAttributes (276ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (485ms)
+			ProcessInitializeOnLoadMethodAttributes (348ms)
 			AfterProcessingInitializeOnLoad (9ms)
 		AwakeInstancesAfterBackupRestoration (4ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 2.38 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.24 ms, found 5 plugins.
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 7354 unused Assets / (6.1 MB). Loaded Objects now: 8224.
-Memory consumption went from 349.9 MB to 343.8 MB.
-Total: 15.848000 ms (FindLiveObjects: 1.917000 ms CreateObjectMapping: 3.396400 ms MarkObjects: 6.659400 ms  DeleteObjects: 3.698800 ms)
+Unloading 7354 unused Assets / (6.5 MB). Loaded Objects now: 8224.
+Memory consumption went from 352.9 MB to 346.4 MB.
+Total: 16.095300 ms (FindLiveObjects: 1.193000 ms CreateObjectMapping: 3.149800 ms MarkObjects: 7.716600 ms  DeleteObjects: 3.833000 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.47 ms, found 5 plugins.
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8224.
-Memory consumption went from 341.9 MB to 339.2 MB.
-Total: 8.880800 ms (FindLiveObjects: 0.612300 ms CreateObjectMapping: 1.072200 ms MarkObjects: 6.591200 ms  DeleteObjects: 0.603100 ms)
+Memory consumption went from 344.8 MB to 342.2 MB.
+Total: 9.938200 ms (FindLiveObjects: 0.754800 ms CreateObjectMapping: 1.785400 ms MarkObjects: 6.585700 ms  DeleteObjects: 0.809800 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-08-27T10:10:30.4348211Z
-  Time since last request: 27521.25170060000164 seconds.
-  importAddress: GUID: 109e9bdd0fcc649c5bc59085c35bdc83 - Path: Assets/Scenes - Importer: PreviewImporter
-Importing 'GUID: 109e9bdd0fcc649c5bc59085c35bdc83 - Path: Assets/Scenes - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 109e9bdd0fcc649c5bc59085c35bdc83' -> (Import Result ID: '2b537e596677218d0484668e3f6c7dd3') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b23cff856b914fe67a8ec014035f2546 DependenciesID=9e14df59876c47ddb9ae3a6667e7a2f7 StaticDependenciesID=c72804aa7227f514047702adf8960dd5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:15:25.2945083Z
-  Time since last request: 294.85123650000003 seconds.
-  importAddress: GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter
-Importing 'GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 00000000000000001000000000000000' -> (Import Result ID: '3aa02e5fcf64c7505b6d074e63811f0f') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=923ecb25fcaecb4cb3c936046707f967 DependenciesID=983b8953d5ce8a7aaf78e1ef9832f984 StaticDependenciesID=1b9e5a313c60f6b85df4db3605c5c793 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:15:29.9035629Z
-  Time since last request: 4.5881369 seconds.
-  importAddress: GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios - Importer: PreviewImporter
-Importing 'GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d920bb34b59155a468b2845f81757c5a' -> (Import Result ID: '34ea54bfa9275496b0927f2ba4b0d5bf') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e5bd774f07946cd77af2f1afc4958f7 DependenciesID=98e1b1b3f76bf24c15d0e7829a7151a2 StaticDependenciesID=35b1d77c486dc0b92b24d8d10cd6214a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:15:30.8620396Z
-  Time since last request: 0.9473707 seconds.
-  importAddress: GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d920bb34b59155a468b2845f81757c5a - Path: Assets/Audios - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d920bb34b59155a468b2845f81757c5a' -> (Import Result ID: '6a2ccaae1f80144662d05f0faa6e04f3') in 0.051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07ea9c35d325bb8b79e6ce28a723a385 DependenciesID=05b0d250cb662e6f7ed32dcb6f9d16a9 StaticDependenciesID=869d68cd4534f49e3dfeec513618732f 
+  Time of request: 2026-08-27T16:56:31.2832124Z
+  Time since last request: 17009.32144250000056 seconds.
+  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: 'ed6ede2320d3dfeed3d5cc3fa83e8075') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18d7e1c70b0cf91134b58ab5b3dbbc19 DependenciesID=a2bffdae2e5633a903e8eeb032169c73 StaticDependenciesID=10cf53f9d0c1e3a5a69dde6fbd908657 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time of request: 2026-08-27T10:15:37.9659699Z
-  Time since last request: 7.0433584 seconds.
-  importAddress: GUID: 2bcd2660ca9b64942af0de543d8d7100 - Path: Assets/InputSystem_Actions.inputactions - Importer: PreviewImporter
-Importing 'GUID: 2bcd2660ca9b64942af0de543d8d7100 - Path: Assets/InputSystem_Actions.inputactions - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 2bcd2660ca9b64942af0de543d8d7100' -> (Import Result ID: 'c17ff38faaad805c8cf59ef0c484892f') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbcb8ab420bbc1c44e477cac3c5525a4 DependenciesID=8261e1c7a42f082bba24a7316bccb7a8 StaticDependenciesID=3e93728cc57b70596c8192e1f4ebc95d 
+  Time of request: 2026-08-27T16:56:31.3694296Z
+  Time since last request: 0.0002723 seconds.
+  importAddress: GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/DefaultVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/DefaultVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3f9215ea0144899419cfbc0957140d3f' -> (Import Result ID: '230a6e934ad23f6af3e488df499fd217') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=45ddde7b5f752d9ec98f3181b2117f4b DependenciesID=b3e256f382929322dd2f0ee219cc6513 StaticDependenciesID=bd8e22dcc26b86bb76415f95b224ee19 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.53 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8226.
+Memory consumption went from 347.1 MB to 344.5 MB.
+Total: 8.190300 ms (FindLiveObjects: 0.503600 ms CreateObjectMapping: 0.975400 ms MarkObjects: 6.086200 ms  DeleteObjects: 0.623700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-08-27T10:15:38.9398469Z
-  Time since last request: 0.9479782 seconds.
-  importAddress: GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/DefaultVolumeProfile.asset - Importer: PreviewImporter
-Importing 'GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/DefaultVolumeProfile.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 3f9215ea0144899419cfbc0957140d3f' -> (Import Result ID: 'd10a965bd32fa367dc63a51617986fb7') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b32306543e69700a2ab7e8a5d8e7a284 DependenciesID=0a33bdfa84ff10eb22cb9e5868f54720 StaticDependenciesID=78fddfd54c13d33ae5df0bd52e9d53ea 
+  Time of request: 2026-08-27T16:58:42.0657381Z
+  Time since last request: 130.6408721 seconds.
+  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: '366b89cdbd87e03db258e32c132ea538') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a65e2e2f92c8be71dec619f8b7bedba DependenciesID=af603edef37c960e5f54871de8a74a34 StaticDependenciesID=16da6e7839e70ea89daf6b97dfbb1ca7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Active build profile path: `Assets/Settings/Build Profiles/Android™.asset`
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.13 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8226.
+Memory consumption went from 349.0 MB to 346.4 MB.
+Total: 9.487100 ms (FindLiveObjects: 0.472500 ms CreateObjectMapping: 1.279700 ms MarkObjects: 7.084200 ms  DeleteObjects: 0.649100 ms)
+
+WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Prepare: number of updated asset objects reloaded= 184
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.62 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8226.
+Memory consumption went from 348.4 MB to 345.7 MB.
+Total: 22.980100 ms (FindLiveObjects: 1.629400 ms CreateObjectMapping: 2.530000 ms MarkObjects: 15.371400 ms  DeleteObjects: 3.443000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-27T17:02:27.4083199Z
+  Time since last request: 225.35819090000001 seconds.
+  importAddress: GUID: 42d833390e1235345b211e1aa58bacdd - Path: Assets/Settings/Build Profiles/Android™.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 42d833390e1235345b211e1aa58bacdd - Path: Assets/Settings/Build Profiles/Android™.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+[Licensing::Client] Successfully resolved entitlement details
+Imported 'GUID: 42d833390e1235345b211e1aa58bacdd' -> (Import Result ID: '1b79ce6b007ebb250b001cddcc3a899d') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb14339b82bd09f0a4cb1116b40bbd3c DependenciesID=b3cfeaec8f8db30e4e56e691b388184e StaticDependenciesID=40fbc1e305d763605bc464332aea5079 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 2.36 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.310 seconds
+Domain Reload Profiling: 2778ms
+	BeginReloadAssembly (416ms)
+		DisableScriptedObjects (58ms)
+		CreateAndSetChildDomain (123ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (927ms)
+		LoadAssemblies (518ms)
+		AnalyzeDomain (372ms)
+			TypeCache.Refresh (217ms)
+				TypeCache.ScanAssembly (195ms)
+			BuildScriptInfoCaches (146ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1312ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (475ms)
+			ProcessInitializeOnLoadMethodAttributes (193ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (61ms)
+Refreshing native plugins compatible for Editor in 2.74 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7354 unused Assets / (7.9 MB). Loaded Objects now: 8238.
+Memory consumption went from 348.7 MB to 340.7 MB.
+Total: 21.358800 ms (FindLiveObjects: 1.095400 ms CreateObjectMapping: 3.447000 ms MarkObjects: 10.679900 ms  DeleteObjects: 6.134100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-27T17:05:57.4276685Z
+  Time since last request: 209.95709840000001 seconds.
+  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: PreviewImporter
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: '09a48540efbe0fdb2244503f58ad1d06') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90ed1bf11bd6e0e85d4c90d5dd7c8fe3 DependenciesID=b72116d8d730b735f7b1d2ffc5b5ebc9 StaticDependenciesID=ed6c7206601cb072ec46cef1bd7660bf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.75 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8238.
+Memory consumption went from 341.6 MB to 339.0 MB.
+Total: 9.468800 ms (FindLiveObjects: 0.590100 ms CreateObjectMapping: 1.553900 ms MarkObjects: 6.770500 ms  DeleteObjects: 0.552500 ms)
+
+Prepare: number of updated asset objects reloaded= 1
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-27T17:18:40.3500193Z
+  Time since last request: 762.98140530000001 seconds.
+  importAddress: GUID: 42d833390e1235345b211e1aa58bacdd - Path: Assets/Settings/Build Profiles/Android™.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 42d833390e1235345b211e1aa58bacdd - Path: Assets/Settings/Build Profiles/Android™.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 42d833390e1235345b211e1aa58bacdd' -> (Import Result ID: 'ee76461fc19ae3d19791a157e16b727d') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51d7ad17a24e17d677f0df5a963fd664 DependenciesID=d0884a2f189f8adf568aafdef2c9a26d StaticDependenciesID=69fc132f5176d4fa3237b9943d042f78 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-08-27T10:19:00.280803Z
-  Time since last request: 201.33796330000001 seconds.
-  importAddress: GUID: a49a60b30d7d14aa1b4987cc4f4d57ac - Path: Assets/MI.wav - Importer: PreviewImporter
-Importing 'GUID: a49a60b30d7d14aa1b4987cc4f4d57ac - Path: Assets/MI.wav - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: a49a60b30d7d14aa1b4987cc4f4d57ac' -> (Import Result ID: 'd08b5ddadcc8e6e75289619bd3422aad') in 0.080 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c03b88632aa74c63104e0c11a39ac69 DependenciesID=7c1bd3af8701f55ae32bee36253730f4 StaticDependenciesID=a50c6136940e26f9bdd4965c6dcaad1b 
+  Time of request: 2026-08-27T17:20:06.9892495Z
+  Time since last request: 86.5530443 seconds.
+  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: 'c84fd966df38f3eb22f98589a4985a08') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b09190d22f325ca248bc391900b086aa DependenciesID=481bce678001d7874e1a02f6607646c4 StaticDependenciesID=ccb61876e25f36375a929d47f78d532a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-27T17:32:00.741074Z
+  Time since last request: 713.78996129999996 seconds.
+  importAddress: GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/Audios/FA.wav - Importer: PreviewImporter
+Importing 'GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/Audios/FA.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 273ec1e520e474736a540b33e48be270' -> (Import Result ID: '540ee68e05322350661deab90a0ea3c0') in 0.089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b5dfc621d830baab7b1f7b172d2f7f0f DependenciesID=7026aae35f0294810adfb3a3aaf63520 StaticDependenciesID=e5e7837d36f064db4570e186d80bb96a 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
-  Time of request: 2026-08-27T10:19:01.1516255Z
-  Time since last request: 0.7776233 seconds.
-  importAddress: GUID: 22356d7119c884c6999893be5270f730 - Path: Assets/RE#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 22356d7119c884c6999893be5270f730 - Path: Assets/RE#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 22356d7119c884c6999893be5270f730' -> (Import Result ID: '5df7939c11a1f597013aa60616f8781d') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20d7d3f3ea88ae8368fe3c268419b73d DependenciesID=f8f6de9050a81ed3fda478f1180191d1 StaticDependenciesID=5b0a2e256f1649092ca43e2d60557efc 
+  Time of request: 2026-08-27T17:45:29.3113377Z
+  Time since last request: 808.51794400000006 seconds.
+  importAddress: GUID: 67db6447946b54c2584cf17a773625e4 - Path: Assets/Audios/DO.wav - Importer: PreviewImporter
+Importing 'GUID: 67db6447946b54c2584cf17a773625e4 - Path: Assets/Audios/DO.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 67db6447946b54c2584cf17a773625e4' -> (Import Result ID: 'c6c6ac7218219f19d890adb965921b14') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4644df2276695b8e00c9397e28fb30b9 DependenciesID=d0bf78885eb20f5af2fbff05bec249e5 StaticDependenciesID=070a034d4a6297c22dc0b9e1b623b93b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.45 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.6 MB). Loaded Objects now: 8248.
+Memory consumption went from 350.0 MB to 347.4 MB.
+Total: 10.128400 ms (FindLiveObjects: 0.534600 ms CreateObjectMapping: 1.500200 ms MarkObjects: 7.295500 ms  DeleteObjects: 0.796200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Import Request.
+  Time of request: 2026-08-27T18:01:19.8390681Z
+  Time since last request: 950.55199570000002 seconds.
+  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: 'f8fce46a71b84c5f94923e5932fb0909') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f670c0c70fd46a6a57a17caae598ff66 DependenciesID=8a0de30f57edb0cc6ed2396b68fe0e45 StaticDependenciesID=556f01283ff98c94adfdc80e17c76d0a 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:01.2213175Z
-  Time since last request: 0.0144887 seconds.
-  importAddress: GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/SI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/SI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 43cf9722e020b4f60931a102600a0bd7' -> (Import Result ID: 'b2474eeee34344931934638d20e58c2e') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=760ddd0faf131171fa62cfe1d1caf13b DependenciesID=e81176348f37cb901bf8dc5f637f5cd0 StaticDependenciesID=6edad12e91c72835d6f9046837d23382 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Could not open file D:/unity/JaleaJam/Library/BuildProfiles/PlatformProfile.b9b35072a6f44c2e863f17467ea3dc13.asset for read
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForgetInternal (string,UnityEngine.Object[],bool)
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForget (UnityEngine.Object[],string,bool)
+UnityEditor.Build.Profile.BuildProfileContext:SaveBuildProfileInProject (UnityEditor.Build.Profile.BuildProfile)
+UnityEditor.Build.Profile.BuildProfileContext:OnDisable ()
+
+[C:\build\output\unity\unity\Runtime\File\OpenFileCache.cpp line 61]
+
+Assertion failed on expression: 'res'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForgetInternal (string,UnityEngine.Object[],bool)
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForget (UnityEngine.Object[],string,bool)
+UnityEditor.Build.Profile.BuildProfileContext:SaveBuildProfileInProject (UnityEditor.Build.Profile.BuildProfile)
+UnityEditor.Build.Profile.BuildProfileContext:OnDisable ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializationCaching\FileCacherRead.cpp line 170]
+
+Serialized files [version 0] before 2019.1 are deprecated. Open and re-save the file: "Library/Unused/49f134d63fe0091498fd6c83a0e02949"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForgetInternal (string,UnityEngine.Object[],bool)
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForget (UnityEngine.Object[],string,bool)
+UnityEditor.Build.Profile.BuildProfileContext:SaveBuildProfileInProject (UnityEditor.Build.Profile.BuildProfile)
+UnityEditor.Build.Profile.BuildProfileContext:OnDisable ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 835]
+
+Unknown error occurred while loading 'Library/BuildProfiles/PlatformProfile.b9b35072a6f44c2e863f17467ea3dc13.asset'.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForgetInternal (string,UnityEngine.Object[],bool)
+UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForget (UnityEngine.Object[],string,bool)
+UnityEditor.Build.Profile.BuildProfileContext:SaveBuildProfileInProject (UnityEditor.Build.Profile.BuildProfile)
+UnityEditor.Build.Profile.BuildProfileContext:OnDisable ()
+
+[ line 0]
+
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.954 seconds
+Domain Reload Profiling: 2761ms
+	BeginReloadAssembly (1305ms)
+		DisableScriptedObjects (39ms)
+		CreateAndSetChildDomain (1084ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (402ms)
+		LoadAssemblies (346ms)
+		AnalyzeDomain (18ms)
+			TypeCache.Refresh (8ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (955ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (358ms)
+			ProcessInitializeOnLoadMethodAttributes (145ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+Refreshing native plugins compatible for Editor in 2.36 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7354 unused Assets / (6.4 MB). Loaded Objects now: 8250.
+Memory consumption went from 350.0 MB to 343.6 MB.
+Total: 14.947000 ms (FindLiveObjects: 0.905200 ms CreateObjectMapping: 3.081500 ms MarkObjects: 6.947000 ms  DeleteObjects: 4.010900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.40 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.062 seconds
+Domain Reload Profiling: 2920ms
+	BeginReloadAssembly (1322ms)
+		DisableScriptedObjects (82ms)
+		CreateAndSetChildDomain (1064ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (440ms)
+		LoadAssemblies (359ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (9ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1064ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (159ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (50ms)
+Refreshing native plugins compatible for Editor in 2.15 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7354 unused Assets / (6.5 MB). Loaded Objects now: 8253.
+Memory consumption went from 350.4 MB to 343.9 MB.
+Total: 16.419000 ms (FindLiveObjects: 1.389100 ms CreateObjectMapping: 3.319800 ms MarkObjects: 7.335300 ms  DeleteObjects: 4.370000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.13 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8253.
+Memory consumption went from 345.5 MB to 342.9 MB.
+Total: 10.656000 ms (FindLiveObjects: 0.504900 ms CreateObjectMapping: 0.828900 ms MarkObjects: 8.535000 ms  DeleteObjects: 0.786100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.28 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.048 seconds
+Domain Reload Profiling: 2962ms
+	BeginReloadAssembly (1328ms)
+		DisableScriptedObjects (90ms)
+		CreateAndSetChildDomain (1062ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (461ms)
+		LoadAssemblies (384ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (10ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1049ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (380ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+Refreshing native plugins compatible for Editor in 2.28 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7354 unused Assets / (6.6 MB). Loaded Objects now: 8256.
+Memory consumption went from 351.2 MB to 344.6 MB.
+Total: 15.923500 ms (FindLiveObjects: 1.214400 ms CreateObjectMapping: 3.370100 ms MarkObjects: 7.059800 ms  DeleteObjects: 4.275200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.04 ms, found 5 plugins.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.6 MB). Loaded Objects now: 8256.
+Memory consumption went from 346.2 MB to 343.6 MB.
+Total: 9.580100 ms (FindLiveObjects: 0.507300 ms CreateObjectMapping: 1.243600 ms MarkObjects: 7.045200 ms  DeleteObjects: 0.781500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.53 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.983 seconds
+Domain Reload Profiling: 2871ms
+	BeginReloadAssembly (1338ms)
+		DisableScriptedObjects (89ms)
+		CreateAndSetChildDomain (1075ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (75ms)
+	LoadAllAssembliesAndSetupDomain (449ms)
+		LoadAssemblies (364ms)
+		AnalyzeDomain (22ms)
+			TypeCache.Refresh (9ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (984ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (113ms)
+			ProcessInitializeOnLoadAttributes (371ms)
+			ProcessInitializeOnLoadMethodAttributes (148ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (45ms)
+Refreshing native plugins compatible for Editor in 2.56 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7372 unused Assets / (8.8 MB). Loaded Objects now: 8259.
+Memory consumption went from 357.5 MB to 348.7 MB.
+Total: 17.858300 ms (FindLiveObjects: 1.184500 ms CreateObjectMapping: 3.179000 ms MarkObjects: 7.801800 ms  DeleteObjects: 5.690400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
 Received Import Request.
-  Time of request: 2026-08-27T10:19:01.2570941Z
-  Time since last request: 0.0005853 seconds.
-  importAddress: GUID: 24847b4743bf84cc38aaa12f818abd9d - Path: Assets/SOL.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 24847b4743bf84cc38aaa12f818abd9d - Path: Assets/SOL.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 24847b4743bf84cc38aaa12f818abd9d' -> (Import Result ID: '40012b1d3281a69e5cebe2d6e91c55a4') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d389bcb144d8364c88e630b28911e82 DependenciesID=3d68b7e0c0e6bada4d8bee111c8e15fc StaticDependenciesID=f1b921a4bf36c7f45abfc4f6124d16c7 
+  Time of request: 2026-08-27T18:54:59.8398501Z
+  Time since last request: 3220.07981699999982 seconds.
+  importAddress: GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/Audios/DO#.wav - Importer: PreviewImporter
+Importing 'GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/Audios/DO#.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 242cefeb040ed477da605eed352e6d2b' -> (Import Result ID: '5e6f7807d6cea02c6cecaad6f6260570') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c579b79143e25404326ccbe10ba0f73 DependenciesID=f9fd6845ac7e9e4c55d7ce3ad5b2a1b6 StaticDependenciesID=88dd19e6c18a36c7a530f5b76acc9680 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 2
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:01.2875469Z
-  Time since last request: 0.0018095 seconds.
-  importAddress: GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/DO#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/DO#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 242cefeb040ed477da605eed352e6d2b' -> (Import Result ID: '70dd9a0a64132c6d5eab2178c5b31abe') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cbb678845d27ee5cd3f85b9bc15c8f85 DependenciesID=2821fc6084bc85dedbf64874c1131f64 StaticDependenciesID=70cf8c1d7ce61ea88295a3f2d55178a2 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.38 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8260.
+Memory consumption went from 350.3 MB to 346.6 MB.
+Total: 10.192900 ms (FindLiveObjects: 0.581300 ms CreateObjectMapping: 1.326700 ms MarkObjects: 6.940600 ms  DeleteObjects: 1.342900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:01.3208876Z
-  Time since last request: 0.0007933 seconds.
-  importAddress: GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/LA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/LA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d029fe943a6544cf2a9d33932f5f938f' -> (Import Result ID: '493c49fc5c93b847d0f37d80ac832f21') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1939267567e8495cafc3fe07f4c798f5 DependenciesID=7291faae41e6ba8f11a587a9a428013a StaticDependenciesID=344e6ea15ac07189309c7e5306b8cfdd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.37 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.965 seconds
+Domain Reload Profiling: 2799ms
+	BeginReloadAssembly (1320ms)
+		DisableScriptedObjects (74ms)
+		CreateAndSetChildDomain (1064ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (410ms)
+		LoadAssemblies (359ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (9ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (966ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (366ms)
+			ProcessInitializeOnLoadMethodAttributes (144ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (46ms)
+Refreshing native plugins compatible for Editor in 2.66 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7372 unused Assets / (7.9 MB). Loaded Objects now: 8262.
+Memory consumption went from 356.0 MB to 348.1 MB.
+Total: 16.823200 ms (FindLiveObjects: 1.345700 ms CreateObjectMapping: 3.357200 ms MarkObjects: 6.819200 ms  DeleteObjects: 5.299300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:01.3497451Z
-  Time since last request: 0.0012578 seconds.
-  importAddress: GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/FA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/FA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0579ea277ce34df1b7cb0210aeba22b' -> (Import Result ID: '8489a669cf41a74b7866aba1479ed452') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2c3bd520837bfe2dfbeaf214cea0a5d DependenciesID=b301eae2948e38567024097060aaa655 StaticDependenciesID=886a7cf5335f540dd33303cfc74d1af6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.18 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8262.
+Memory consumption went from 351.1 MB to 347.4 MB.
+Total: 9.786200 ms (FindLiveObjects: 0.501200 ms CreateObjectMapping: 1.389300 ms MarkObjects: 6.519000 ms  DeleteObjects: 1.374900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:01.3758921Z
-  Time since last request: 0.0005951 seconds.
-  importAddress: GUID: bbd21168df0c14cd8916d11a0e164431 - Path: Assets/DO2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: bbd21168df0c14cd8916d11a0e164431 - Path: Assets/DO2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: bbd21168df0c14cd8916d11a0e164431' -> (Import Result ID: '0d94021fda689a3fdb4e1c294dec44b8') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=efa5aec77a24e57492343c232579539d DependenciesID=597625b20328157b9be8160d8c0ddbda StaticDependenciesID=e7eb641739c6def7e6ea7b9075defd2f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.30 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.063 seconds
+Domain Reload Profiling: 2923ms
+	BeginReloadAssembly (1295ms)
+		DisableScriptedObjects (42ms)
+		CreateAndSetChildDomain (1075ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (458ms)
+		LoadAssemblies (381ms)
+		AnalyzeDomain (24ms)
+			TypeCache.Refresh (10ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1064ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			BeforeProcessingInitializeOnLoad (124ms)
+			ProcessInitializeOnLoadAttributes (411ms)
+			ProcessInitializeOnLoadMethodAttributes (148ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (47ms)
+Refreshing native plugins compatible for Editor in 2.45 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7372 unused Assets / (8.6 MB). Loaded Objects now: 8265.
+Memory consumption went from 356.8 MB to 348.1 MB.
+Total: 16.494900 ms (FindLiveObjects: 0.874800 ms CreateObjectMapping: 3.409300 ms MarkObjects: 6.840200 ms  DeleteObjects: 5.368800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:01.4094732Z
-  Time since last request: 0.0005974 seconds.
-  importAddress: GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/FA.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 273ec1e520e474736a540b33e48be270 - Path: Assets/FA.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 273ec1e520e474736a540b33e48be270' -> (Import Result ID: 'bcc116ae325e20ab26299f7c1860b899') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf32f1c8bd02ca2e18be9210924ee102 DependenciesID=4fb3e7e5d28a85ab2e94d5528e6184bb StaticDependenciesID=1eac2e141a5e877ca6df9c839a4b6c8e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.39 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8265.
+Memory consumption went from 351.8 MB to 348.2 MB.
+Total: 9.925500 ms (FindLiveObjects: 0.542000 ms CreateObjectMapping: 1.334100 ms MarkObjects: 6.764000 ms  DeleteObjects: 1.284200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:32.6349506Z
-  Time since last request: 31.1995481 seconds.
-  importAddress: GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/Audios/SI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 43cf9722e020b4f60931a102600a0bd7 - Path: Assets/Audios/SI.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 43cf9722e020b4f60931a102600a0bd7' -> (Import Result ID: 'a0e006bf26fdb037774de18238f426e7') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d4e834b58629a8177a4259d632171d6 DependenciesID=b6ce4a9a4b2627d01dbe7bf1313c4f14 StaticDependenciesID=6edad12e91c72835d6f9046837d23382 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.50 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.978 seconds
+Domain Reload Profiling: 2805ms
+	BeginReloadAssembly (1332ms)
+		DisableScriptedObjects (84ms)
+		CreateAndSetChildDomain (1073ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (397ms)
+		LoadAssemblies (339ms)
+		AnalyzeDomain (18ms)
+			TypeCache.Refresh (7ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (979ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (113ms)
+			ProcessInitializeOnLoadAttributes (372ms)
+			ProcessInitializeOnLoadMethodAttributes (146ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+Refreshing native plugins compatible for Editor in 2.31 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7372 unused Assets / (8.5 MB). Loaded Objects now: 8268.
+Memory consumption went from 357.5 MB to 349.0 MB.
+Total: 16.499800 ms (FindLiveObjects: 0.911700 ms CreateObjectMapping: 3.213600 ms MarkObjects: 6.619800 ms  DeleteObjects: 5.752200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:32.6581728Z
-  Time since last request: 0.0006919 seconds.
-  importAddress: GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/Audios/DO#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 242cefeb040ed477da605eed352e6d2b - Path: Assets/Audios/DO#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 242cefeb040ed477da605eed352e6d2b' -> (Import Result ID: '71abe5d89b380573cfed75d4be5c7e88') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30a0f334c42ec988d7345a0f44db101d DependenciesID=de1231301e6da22888679f0544d0f3dc StaticDependenciesID=70cf8c1d7ce61ea88295a3f2d55178a2 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.26 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8268.
+Memory consumption went from 352.6 MB to 348.9 MB.
+Total: 12.608300 ms (FindLiveObjects: 0.505600 ms CreateObjectMapping: 1.305900 ms MarkObjects: 8.913200 ms  DeleteObjects: 1.882200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:32.6844864Z
-  Time since last request: 0.0005395 seconds.
-  importAddress: GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/Audios/LA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d029fe943a6544cf2a9d33932f5f938f - Path: Assets/Audios/LA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d029fe943a6544cf2a9d33932f5f938f' -> (Import Result ID: 'de2a58a6e36c07965cc364cb4eecd82d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=80ef691ac9087feb4259ebc5de430d1d DependenciesID=578f5e7aac55c0e1d41c4fa6311700d2 StaticDependenciesID=344e6ea15ac07189309c7e5306b8cfdd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+ADTM: Control thread waiting for realtime thread timed out, have to lock...
+Refreshing native plugins compatible for Editor in 2.12 ms, found 5 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.013 seconds
+Domain Reload Profiling: 2830ms
+	BeginReloadAssembly (1314ms)
+		DisableScriptedObjects (69ms)
+		CreateAndSetChildDomain (1070ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (405ms)
+		LoadAssemblies (358ms)
+		AnalyzeDomain (18ms)
+			TypeCache.Refresh (8ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1014ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (115ms)
+			ProcessInitializeOnLoadAttributes (395ms)
+			ProcessInitializeOnLoadMethodAttributes (147ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (45ms)
+Refreshing native plugins compatible for Editor in 2.10 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7372 unused Assets / (8.7 MB). Loaded Objects now: 8271.
+Memory consumption went from 358.3 MB to 349.6 MB.
+Total: 17.235100 ms (FindLiveObjects: 1.077500 ms CreateObjectMapping: 3.596700 ms MarkObjects: 7.119500 ms  DeleteObjects: 5.439100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:32.7119095Z
-  Time since last request: 0.0008625 seconds.
-  importAddress: GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/Audios/FA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0579ea277ce34df1b7cb0210aeba22b - Path: Assets/Audios/FA#.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0579ea277ce34df1b7cb0210aeba22b' -> (Import Result ID: '5e81326c52d9610a9a3c821dca480642') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=adfa7432f20feb3f380d77d79ceb3c17 DependenciesID=0f0e0c3c2c7e953bfaed3ef58324cde0 StaticDependenciesID=886a7cf5335f540dd33303cfc74d1af6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.14 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8271.
+Memory consumption went from 353.3 MB to 349.7 MB.
+Total: 9.319100 ms (FindLiveObjects: 0.493200 ms CreateObjectMapping: 1.218300 ms MarkObjects: 6.350100 ms  DeleteObjects: 1.255700 ms)
+
+Prepare: number of updated asset objects reloaded= 1
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
 ========================================================================
-Received Import Request.
-  Time of request: 2026-08-27T10:19:32.741058Z
-  Time since last request: 0.0004496 seconds.
-  importAddress: GUID: 043ea2ba266634c1ba928f0ac1757f8c - Path: Assets/Audios/RE.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 043ea2ba266634c1ba928f0ac1757f8c - Path: Assets/Audios/RE.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 043ea2ba266634c1ba928f0ac1757f8c' -> (Import Result ID: '6f1f74817897324e0f53833a6cbd21c7') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ca5f4f4da862416fd23ef4890b516df DependenciesID=887843dfe8fb8b01c5604ef3575eb9f5 StaticDependenciesID=8be6af91968851e6b94f8305fbccd04e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.34 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8271.
+Memory consumption went from 353.7 MB to 350.1 MB.
+Total: 8.759400 ms (FindLiveObjects: 0.489400 ms CreateObjectMapping: 0.907200 ms MarkObjects: 6.150900 ms  DeleteObjects: 1.210000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.82 ms, found 5 plugins.
+Unloading 40 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (3.7 MB). Loaded Objects now: 8271.
+Memory consumption went from 354.1 MB to 350.5 MB.
+Total: 13.621600 ms (FindLiveObjects: 0.728000 ms CreateObjectMapping: 1.725500 ms MarkObjects: 9.494000 ms  DeleteObjects: 1.671600 ms)
+
+Prepare: number of updated asset objects reloaded= 1
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2099200 -> 2361344
+Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 0f5468eace7b1ca46bae0559158dbb31
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - combatManager: {instanceID: 0}
+  - notaBaseDo: {fileID: 8300000, guid: 67db6447946b54c2584cf17a773625e4, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
